@@ -11,6 +11,6 @@
   * Function `mapStateToProps` is the glue between React and Redux.
   * Containers re-render whenever application state changes.
 ### Actions
-* Action creator is a function that returns an action.
+* Action creator is a function that returns an action, what is called when IE a user clicks on a button.
   * An action is an object with a `type` (purpose of action) property and a `payload` (event data) property.
 * `bindActionCreators` and `dispatch` takes whatever object comes in from the action creator and makes sure it flows through all the reducers (our state holders).
