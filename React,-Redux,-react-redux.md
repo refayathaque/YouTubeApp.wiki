@@ -12,4 +12,5 @@
   * Containers re-render whenever application state changes.
 ### Actions
 * Action creator is a function that returns an action.
+  * An action is an object with a type property and a payload (event data) property.
 * `bindActionCreators` and `dispatch` takes whatever object comes in from the action creator and makes sure it flows through all the reducers (our state holders).
